@@ -1,0 +1,12 @@
+@plugin "daisyui";
+@import "tailwindcss";
+
+
+a.active {
+     text-decoration: underline;
+     color: black;
+     background-color:antiquewhite ;
+     padding: 4px;
+
+  }
+  

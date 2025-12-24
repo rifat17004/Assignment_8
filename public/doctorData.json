@@ -1,0 +1,182 @@
+[
+  {
+    "Id": 1,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Monday", "Tuesday", "Wednesday"],
+    "consultation_fee": "100",
+    "institute": "NeuroCare Center, Miami",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+  {
+    "Id": 2,
+    "image": "https://i.ibb.co/pTQDWrZ/portrait-male-physician-looking-camera-isolated-white-background.jpg",
+    "name": "Dr. Daniel Smith",
+    "education": "MBBS, MS (Orthopaedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "10+ Years Experience",
+    "registration_number": "REG234567",
+    "availability": true,
+    "availability_day": ["Monday", "Thursday", "Friday"],
+    "consultation_fee": "600",
+    "institute": "City General Hospital, San Francisco",
+    "doctorDetail": "Dr. Daniel Smith has extensive experience in joint replacement surgeries and sports medicine."
+  },
+  {
+    "Id": 3,
+    "image": "https://i.ibb.co/8L39PXFX/attractive-female-doctor-standing-with-documents-hospital.jpg",
+    "name": "Dr. Priya Kapoor",
+    "education": "MBBS, DGO, MS (Gynecology)",
+    "speciality": "Gynecologist",
+    "experience": "8+ Years Experience",
+    "registration_number": "REG345678",
+    "availability": false,
+    "availability_day": ["Thursday", "Friday"],
+    "consultation_fee": "400",
+    "institute": "Bright Kids Hospital, Houston",
+    "doctorDetail": "Dr. Priya Kapoor specializes in prenatal care, infertility treatments, and women's wellness programs."
+  },
+  {
+    "Id": 4,
+    "image": "https://i.ibb.co/5WNH0Wsb/pexels-shvetsa-3902881.jpg",
+    "name": "Dr. Marcus Lee",
+    "education": "MBBS, MD (Pediatrics)",
+    "speciality": "Pediatrician",
+    "experience": "9+ Years Experience",
+    "registration_number": "REG456789",
+    "availability": true,
+    "availability_day": ["Monday", "Tuesday"],
+    "consultation_fee": "500",
+    "institute": "Women's Health Center, Chicago",
+    "doctorDetail": "Dr. Marcus Lee is known for his expertise in child development and pediatric infectious diseases."
+  },
+  {
+    "Id": 5,
+    "image": "https://i.ibb.co/8L39PXFX/attractive-female-doctor-standing-with-documents-hospital.jpg",
+    "name": "Dr. Sophia Martinez",
+    "education": "MBBS, DM (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "11+ Years Experience",
+    "registration_number": "REG567890",
+    "availability": false,
+    "availability_day": ["Monday", "Thursday", "Friday"],
+    "consultation_fee": "100",
+    "institute": "OrthoPlus Clinic, Los Angeles",
+    "doctorDetail": "Dr. Sophia Martinez specializes in treating epilepsy, migraines, and neurodegenerative disorders."
+  },
+  {
+    "Id": 6,
+    "image": "https://i.ibb.co/5WNH0Wsb/pexels-shvetsa-3902881.jpg",
+    "name": "Dr. Ahmed Khan",
+    "education": "MBBS, MS (General Surgery)",
+    "speciality": "General Surgeon",
+    "experience": "7+ Years Experience",
+    "registration_number": "REG678901",
+    "availability": true,
+    "availability_day": ["Monday", "Tuesday", "Thursday", "Friday"],
+    "consultation_fee": "700",
+    "institute": "Heart Care Hospital, New York",
+    "doctorDetail": "Dr. Ahmed Khan is a leading surgeon specializing in minimally invasive surgeries and trauma care."
+  },
+
+  {
+    "Id": 7,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Monday", "Wednesday", "Thursday", "Friday"],
+    "consultation_fee": "200",
+    "institute": "guildFord Care Hospital, Sydney",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+
+  {
+    "Id": 8,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Monday", "Tuesday", "Wednesday", "Friday"],
+    "consultation_fee": "250",
+    "institute": "Granvill Care Hospital, Aus",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+
+  {
+    "Id": 9,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "consultation_fee": "200",
+    "institute": "Heart Care Hospital, Auburn",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+
+  {
+    "Id": 10,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Monday", "Tuesday", "Thursday", "Friday"],
+    "consultation_fee": "60",
+    "institute": "Heart Care Hospital, Fairfild",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+
+  {
+    "Id": 11,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": ["Monday", "Wednesday", "Thursday", "Friday"],
+    "consultation_fee": "500",
+    "institute": "Hoberd Care Hospital, Liverpool",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  },
+
+  {
+    "Id": 12,
+    "image": "https://i.ibb.co/jPrF895J/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg",
+    "name": "Dr. Emily Carter",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "12+ Years Experience",
+    "registration_number": "REG123456",
+    "availability": false,
+    "availability_day": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "consultation_fee": "200",
+    "institute": "rice Care Hospital,NONI mia",
+    "doctorDetail": "Dr. Emily Carter is a board-certified cardiologist with expertise in heart failure and hypertension management."
+  }
+]
